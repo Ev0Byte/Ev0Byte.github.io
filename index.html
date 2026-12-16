@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evan Little – Entry-level SOC analyst, Chicago</title>
+<meta name="description" content="Evan Little is an entry-level SOC analyst candidate in Chicago with 8+ years of network and VoIP troubleshooting, hands-on Splunk and Cisco Packet Tracer experience, and Security+ in progress.">
+<meta property="og:title" content="Evan Little – Entry-level SOC analyst">
+<meta property="og:description" content="8+ years troubleshooting broadband, VoIP and IP networks. Now training in security monitoring and log analysis.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#E9EDF1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23D9480F'/%3E%3Cpath d='M8 22V10h4v8h6v4z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=JetBrains+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9EDF1;
+    --surface: #F6F8FA;
+    --ink: #14212E;
+    --muted: #4B5B6A;
+    --rule: #C3CCD5;
+    --signal: #C2410C;      /* field-tech safety orange, darkened for text contrast */
+    --signal-bg: #D9480F;
+    --steel: #2B6670;
+    --on-signal: #FFFFFF;
+    --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #121B24;
+      --surface: #19242F;
+      --ink: #E7EDF2;
+      --muted: #A3B1BE;
+      --rule: #2E3C4A;
+      --signal: #FF8A4C;
+      --signal-bg: #FF7A33;
+      --steel: #7CC3CC;
+      --on-signal: #121B24;
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { color: var(--signal); }
+  :focus-visible { outline: 3px solid var(--signal-bg); outline-offset: 3px; border-radius: 2px; }
+
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* Header */
+  header.top { padding: 1.5rem 0; }
+  header.top .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+  .brand { font-family: var(--display); font-weight: 800; font-size: 1.125rem; letter-spacing: -0.01em; text-decoration: none; }
+  nav { display: flex; gap: 1.5rem; font-size: 0.9375rem; }
+  nav a { text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--ink); text-decoration: underline; }
+
+  /* Hero */
+  .hero { padding: 4.5rem 0 3.5rem; }
+  .hero h1 {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: clamp(2.25rem, 6vw, 4.25rem);
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    margin: 0 0 1.75rem;
+    max-width: 17ch;
+  }
+  .hero h1 span { color: var(--signal); }
+  .hero .lede { font-size: 1.1875rem; max-width: 58ch; margin: 0 0 2rem; color: var(--muted); }
+  .hero .lede strong { color: var(--ink); font-weight: 600; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn {
+    display: inline-block;
+    padding: 0.8rem 1.25rem;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    border: 2px solid var(--ink);
+    border-radius: 4px;
+  }
+  .btn.primary { background: var(--signal-bg); border-color: var(--signal-bg); color: var(--on-signal); }
+  .btn.primary:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .btn.secondary:hover { background: var(--ink); color: var(--paper); }
+
+  /* Sections */
+  section { padding: 3.5rem 0; border-top: 2px solid var(--ink); }
+  .grid { display: grid; gap: 1.5rem 3rem; }
+  @media (min-width: 820px) { .grid { grid-template-columns: 220px 1fr; } }
+  h2 {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: -0.01em;
+    margin: 0;
+    line-height: 1.2;
+  }
+  h2 + p.sub { margin: 0.5rem 0 0; color: var(--muted); font-size: 0.9375rem; }
+
+  /* Career log */
+  .log { list-style: none; margin: 0; padding: 0; }
+  .entry {
+    display: grid;
+    gap: 0.35rem 1.5rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .entry:first-child { padding-top: 0; }
+  .entry:last-child { border-bottom: 0; }
+  @media (min-width: 640px) { .entry { grid-template-columns: 150px 1fr; } }
+  .when { font-family: var(--mono); font-size: 0.8125rem; color: var(--muted); padding-top: 0.2rem; }
+  .entry h3 { font-family: var(--display); font-size: 1.1875rem; margin: 0; font-weight: 700; letter-spacing: -0.005em; }
+  .entry .kind {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--steel);
+    border: 1px solid currentColor;
+    border-radius: 3px;
+    padding: 0 0.4rem;
+    margin-left: 0.5rem;
+    vertical-align: 2px;
+    font-weight: 500;
+  }
+  .entry ul { margin: 0.5rem 0 0; padding-left: 1.1rem; }
+  .entry li { margin-bottom: 0.3rem; }
+  .entry li::marker { color: var(--signal); }
+
+  /* Skills */
+  dl.skills { margin: 0; display: grid; gap: 1.25rem; }
+  dl.skills div { display: grid; gap: 0.15rem 1.5rem; }
+  @media (min-width: 640px) { dl.skills div { grid-template-columns: 170px 1fr; } }
+  dl.skills dt { font-weight: 600; }
+  dl.skills dd { margin: 0; color: var(--muted); }
+
+  /* Labs */
+  .labs { list-style: none; padding: 0; margin: 0; }
+  .labs li { padding: 0 0 1.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--rule); }
+  .labs li:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  .labs h3 { font-family: var(--display); font-size: 1.1875rem; margin: 0 0 0.35rem; }
+  .labs p { margin: 0; color: var(--muted); max-width: 62ch; }
+  .labs .tools { font-family: var(--mono); font-size: 0.8125rem; margin-top: 0.5rem; color: var(--steel); }
+
+  /* Certs */
+  .certs { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+  .certs li { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; align-items: baseline; justify-content: space-between; max-width: 520px; padding-bottom: 0.75rem; border-bottom: 1px solid var(--rule); }
+  .certs .status { font-family: var(--mono); font-size: 0.8125rem; color: var(--signal); }
+
+  /* Contact */
+  .contact p { margin: 0 0 1.25rem; max-width: 52ch; }
+  .contact .big { font-family: var(--display); font-weight: 700; font-size: clamp(1.25rem, 3.5vw, 1.75rem); letter-spacing: -0.01em; overflow-wrap: anywhere; }
+
+  footer { padding: 2rem 0 3rem; color: var(--muted); font-size: 0.875rem; border-top: 1px solid var(--rule); }
+
+  /* One orchestrated moment: the career log loads in line by line */
+  @media (prefers-reduced-motion: no-preference) {
+    .entry { opacity: 0; animation: line-in 0.5s ease-out forwards; }
+    .entry:nth-child(1) { animation-delay: 0.15s; }
+    .entry:nth-child(2) { animation-delay: 0.3s; }
+    .entry:nth-child(3) { animation-delay: 0.45s; }
+    .entry:nth-child(4) { animation-delay: 0.6s; }
+    @keyframes line-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Evan Little</a>
+    <nav aria-label="Primary">
+      <a href="#career">Career</a>
+      <a href="#skills">Skills</a>
+      <a href="#labs">Labs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1>I spent eight years tracing faults in other people's networks. <span>Now I trace them in the logs.</span></h1>
+      <p class="lede">
+        I'm an entry-level SOC analyst candidate in Chicago. I'm finishing the <strong>Per Scholas cybersecurity program</strong> in February 2027, with hands-on time in Splunk and Cisco Packet Tracer, and I'm working toward Security+.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="Evan_Little_Resume.pdf">Download resume</a>
+        <a class="btn secondary" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="career">
+    <div class="wrap grid">
+      <div>
+        <h2>Career log</h2>
+        <p class="sub">Newest first</p>
+      </div>
+      <ol class="log">
+        <li class="entry">
+          <div class="when">Oct 2026 – Feb 2027</div>
+          <div>
+            <h3>Per Scholas, Cybersecurity <span class="kind">training</span></h3>
+            <ul>
+              <li>Investigated security alerts and documented findings following incident response procedures.</li>
+              <li>Used SIEM tools to review network and endpoint activity and support threat detection.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="when">2019 – present</div>
+          <div>
+            <h3>Freelance graphic designer <span class="kind">self-employed</span></h3>
+            <ul>
+              <li>Confirmed project requirements with clients and delivered approved final files.</li>
+              <li>Handled sensitive client and family files with confidentiality and accuracy, using Dropbox for secure sharing.</li>
+              <li>Restored and edited photos in Photoshop with close attention to quality control.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="when">2014 – 2019</div>
+          <div>
+            <h3>AT&amp;T | DIRECTV, Premises Technician 1 and 2 <span class="kind">field service</span></h3>
+            <ul>
+              <li>Installed, tested and troubleshot broadband, IPTV and VoIP at 6 to 8 customer locations a day.</li>
+              <li>Supported 5 to 10+ business installs a month: VoIP systems, IP cameras, network switches, static IP devices and POS systems.</li>
+              <li>Diagnosed faults on Cat6 and telephone networks, restored service, and documented each fix.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="when">2011 – 2014</div>
+          <div>
+            <h3>Dish Network, Field Service Specialist 3 <span class="kind">field service</span></h3>
+            <ul>
+              <li>Completed about four installation and service appointments a day for homes and businesses.</li>
+              <li>Aligned satellite dishes and verified signal strength with signal meters.</li>
+              <li>Configured broadband and troubleshot on-site network and equipment issues.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap grid">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Security operations</dt><dd>SIEM and log analysis (Splunk), network security monitoring, access control lists, defense-in-depth concepts</dd></div>
+        <div><dt>Networking</dt><dd>TCP/IP, IP addressing, router and switch configuration, wireless configuration, static IP setup</dd></div>
+        <div><dt>Infrastructure</dt><dd>Cat6 cabling, network testing, VoIP, IPTV systems</dd></div>
+        <div><dt>Tools</dt><dd>Splunk, Cisco Packet Tracer, JDSU signal and network test meters, work-order ticketing systems</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="labs">
+    <div class="wrap grid">
+      <div>
+        <h2>Labs and projects</h2>
+      </div>
+      <!-- EDIT: replace these descriptions with what you actually built, and add links to write-ups or screenshots. -->
+      <ul class="labs">
+        <li>
+          <h3>Log analysis in Splunk</h3>
+          <p>Searched and filtered events to review network and endpoint activity, then documented what I found the way an incident ticket would.</p>
+          <div class="tools">Splunk</div>
+        </li>
+        <li>
+          <h3>Network labs in Cisco Packet Tracer</h3>
+          <p>Configured routers, switches and wireless, and used access control lists to control which traffic is allowed through.</p>
+          <div class="tools">Cisco Packet Tracer</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="certs">
+    <div class="wrap grid">
+      <h2>Certifications</h2>
+      <ul class="certs">
+        <li><span>CompTIA Security+</span><span class="status">In progress</span></li>
+        <li><span>Splunk Core Certified User (SPLK-1001)</span><span class="status">In progress</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap grid">
+      <h2>Contact</h2>
+      <div>
+        <p>I'm looking for an entry-level SOC analyst role. Email is the quickest way to reach me.</p>
+        <p class="big"><a href="mailto:evan.little85@gmail.com">evan.little85@gmail.com</a></p>
+        <div class="actions">
+          <a class="btn secondary" href="https://www.linkedin.com/in/evanklittle/" rel="noopener">LinkedIn</a>
+          <a class="btn secondary" href="Evan_Little_Resume.pdf">Resume (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Evan Little, Chicago, IL</div>
+</footer>
+
+</body>
+</html>
